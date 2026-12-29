@@ -5,7 +5,7 @@
     "starter_probabilities": 514
   },
   "dataset": "metadata",
-  "generated_at": "2026-12-29T00:50:13.768385+01:00",
+  "generated_at": "2026-12-29T10:39:59.187458+01:00",
   "last_error": "invalid daily change for player row",
   "pipeline_status": "failed",
   "platform": "laliga_fantasy_oficial",
