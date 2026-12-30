@@ -5,7 +5,7 @@
     "starter_probabilities": 514
   },
   "dataset": "metadata",
-  "generated_at": "2026-12-30T10:23:31.657381+01:00",
+  "generated_at": "2026-12-30T21:47:15.644141+01:00",
   "last_error": "market value changed by more than 50% for futbolfantasy:1059",
   "pipeline_status": "failed",
   "platform": "laliga_fantasy_oficial",
